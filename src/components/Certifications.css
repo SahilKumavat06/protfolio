@@ -1,0 +1,32 @@
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.cert-card {
+  padding: 30px 26px;
+  text-align: center;
+}
+
+.cert-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.cert-title {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.cert-issuer {
+  font-size: 13.5px;
+  color: var(--color-text-secondary);
+}
