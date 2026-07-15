@@ -9,7 +9,7 @@ export const PERSONAL_INFO = {
   phone: '+91 97243 07765',
   github: 'https://github.com/', // update with real GitHub profile URL
   linkedin: 'https://linkedin.com/', // update with real LinkedIn profile URL
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/Resume.pdf',
   intro:
     'Full Stack Developer passionate about building responsive, user-friendly web applications using React.js, JavaScript, Python, Django, MongoDB and MySQL. I enjoy solving real-world problems through clean code and modern web technologies.',
   about:
