@@ -110,7 +110,15 @@ export const PROJECTS = [
     demo: '#',
   },
   {
-    id: 'proj-2',
+  id: 'proj-2',
+  name: 'Smart Expense Tracker',
+  category: 'Finance Management Web Application',
+  description: 'Track income, expenses, budgets, and savings through a modern finance dashboard.',
+  tech: ['HTML5','CSS3','JavaScript (ES6)','Chart.js','Local Storage','Git','GitHub','Vercel'],
+  demo: 'https://smart-finance-expense-tracker.vercel.app/login.html'
+},
+  {
+    id: 'proj-3',
     name: 'E-Commerce Website',
     category: 'Full Stack Application',
     description: 'Online store with product listing, cart, wishlist and authentication in a fully responsive UI.',
@@ -119,7 +127,7 @@ export const PROJECTS = [
     demo: '#',
   },
   {
-    id: 'proj-3',
+    id: 'proj-4',
     name: 'Task Management System',
     category: 'Web Application',
     description: 'Create, edit and track tasks by status from a clean project dashboard.',
@@ -128,7 +136,7 @@ export const PROJECTS = [
     demo: '#',
   },
   {
-    id: 'proj-4',
+    id: 'proj-5',
     name: 'Personal Finance Tracker',
     category: 'Web Application',
     description: 'Track income and expenses with monthly analytics, reports and pie charts.',
@@ -137,7 +145,7 @@ export const PROJECTS = [
     demo: '#',
   },
   {
-    id: 'proj-5',
+    id: 'proj-6',
     name: 'College Faculty Website',
     category: 'Frontend Project',
     description: 'Responsive faculty management website built for Gujarat University.',
